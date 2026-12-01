@@ -23,7 +23,7 @@ for item in range(2000):
     if checking == compare:
         count += 1
     else:
-        if count == 0:
+        if count == 0 or count == 1:
             print(checking, count)
         count = 0
     i += 1
