@@ -17,13 +17,13 @@ for i in range(n-1):
 
 count = 0
 i = 0
-for item in range(2000):
+for item in range(len(array)-1):
     checking = array[i]
     compare = array[i+1]
     if checking == compare:
         count += 1
     else:
-        if count == 0 or count == 1:
+        if count > 4:
             print(checking, count)
         count = 0
     i += 1
